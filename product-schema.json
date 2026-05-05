@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Wedding Tableware Products",
+  "itemListElement": [
+    {
+      "@type": "Product",
+      "name": "White Disposable Wedding Plates Set",
+      "description": "10-inch white plastic dinner plates, BPA-free, pack of 200. Perfect for weddings and events.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Elegant Wedding Table"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "156"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Crystal Clear Wedding Champagne Flutes",
+      "description": "Elegant disposable champagne flutes for weddings. Crystal clear plastic, pack of 24.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Elegant Wedding Table"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Gold Disposable Wedding Cutlery Set",
+      "description": "Premium gold plastic cutlery set. Includes knives, forks, and spoons. Elegant finish.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Elegant Wedding Table"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  ]
+}

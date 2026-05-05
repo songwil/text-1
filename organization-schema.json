@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Elegant Wedding Table",
+  "url": "https://elegantweddingtable.com",
+  "logo": "https://elegantweddingtable.com/logo.png",
+  "email": "service@elegantweddingtable.com",
+  "description": "Elegant disposable wedding tableware sets that look like real china. BPA-free plates, glasses, cutlery and napkins for weddings.",
+  "sameAs": [],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "service@elegantweddingtable.com",
+    "contactType": "customer service"
+  }
+}
